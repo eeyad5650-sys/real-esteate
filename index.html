@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Estates Egypt - Premier Real Estate in New Cairo, Sheikh Zayed, and North Coast">
+  <title>Luxury Estates Egypt | Premier Real Estate</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="loader"></div>
+    <div class="loader-text">LUXURY ESTATES</div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top transparent-nav" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-white" href="index.html">
+        <i class="fas fa-crown text-gold me-2"></i>
+        LUXURY<span class="text-gold">ESTATES</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="ms-lg-3 d-none d-lg-block">
+          <a href="compare.html" class="text-gold me-3"><i class="fas fa-chart-simple fs-5"></i></a>
+          <i class="fas fa-user-circle text-gold fs-4" style="cursor: pointer;" data-bs-toggle="modal" data-bs-target="#loginModal"></i>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content" data-aos="fade-up">
+      <div class="hero-badge mb-3">
+        <span class="badge bg-gold">Egypt's #1 Luxury Real Estate</span>
+      </div>
+      <h1 class="display-3 fw-bold">Find Your Dream Home<br>in <span class="text-gold">Egypt</span></h1>
+      <p class="lead mb-4">Luxury compounds in New Cairo, Sheikh Zayed & North Coast</p>
+      <div class="hero-stats mb-5">
+        <div class="stat-item"><span class="stat-number">500+</span><span>Properties</span></div>
+        <div class="stat-item"><span class="stat-number">50+</span><span>Compounds</span></div>
+        <div class="stat-item"><span class="stat-number">1000+</span><span>Happy Clients</span></div>
+        <div class="stat-item"><span class="stat-number">98%</span><span>Satisfaction</span></div>
+      </div>
+      
+      <!-- Search Bar -->
+      <div class="search-card">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <label class="form-label"><i class="fas fa-map-marker-alt text-gold me-1"></i> Location</label>
+            <select id="searchLocation" class="form-select">
+              <option value="all">All Locations</option>
+              <option value="new cairo">New Cairo</option>
+              <option value="sheikh zayed">Sheikh Zayed</option>
+              <option value="north coast">North Coast</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label"><i class="fas fa-building text-gold me-1"></i> Property Type</label>
+            <select id="searchType" class="form-select">
+              <option value="all">All Types</option>
+              <option value="apartment">Apartment</option>
+              <option value="villa">Villa</option>
+              <option value="twin house">Twin House</option>
+              <option value="penthouse">Penthouse</option>
+              <option value="chalet">Chalet</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <label class="form-label"><i class="fas fa-egyptian-pound-sign text-gold me-1"></i> Max Price (EGP)</label>
+            <select id="searchPrice" class="form-select">
+              <option value="any">Any</option>
+              <option value="5000000">5,000,000</option>
+              <option value="10000000">10,000,000</option>
+              <option value="20000000">20,000,000</option>
+              <option value="50000000">50,000,000+</option>
+            </select>
+          </div>
+          <div class="col-md-2 d-flex align-items-end">
+            <a href="properties.html" class="btn btn-gold w-100">Search <i class="fas fa-search ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <a href="#featured"><i class="fas fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- Quick Links to New Pages -->
+  <section class="container mt-5 pt-4">
+    <div class="row g-4 text-center">
+      <div class="col-md-3 col-6" data-aos="fade-up">
+        <a href="properties.html" class="quick-link-card">
+          <i class="fas fa-building fa-3x text-gold mb-3"></i>
+          <h5>All Properties</h5>
+          <p class="small text-muted">Browse our full portfolio</p>
+        </a>
+      </div>
+      <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="50">
+        <a href="agents.html" class="quick-link-card">
+          <i class="fas fa-users fa-3x text-gold mb-3"></i>
+          <h5>Our Agents</h5>
+          <p class="small text-muted">Meet our experts</p>
+        </a>
+      </div>
+      <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="100">
+        <a href="blog.html" class="quick-link-card">
+          <i class="fas fa-newspaper fa-3x text-gold mb-3"></i>
+          <h5>Latest News</h5>
+          <p class="small text-muted">Real estate insights</p>
+        </a>
+      </div>
+      <div class="col-md-3 col-6" data-aos="fade-up" data-aos-delay="150">
+        <a href="compare.html" class="quick-link-card">
+          <i class="fas fa-chart-simple fa-3x text-gold mb-3"></i>
+          <h5>Compare</h5>
+          <p class="small text-muted">Compare properties</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Properties Section -->
+  <section id="featured" class="container my-5 py-4">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-subtitle">Best Choices</span>
+      <h2 class="section-title">Featured <span class="text-gold">Properties</span></h2>
+      <p class="text-muted">Handpicked luxury homes across Egypt's most prestigious locations</p>
+    </div>
+    <div class="row g-4" id="propertiesContainer">
+      <!-- JS will inject 6 featured properties -->
+    </div>
+    <div class="text-center mt-5">
+      <a href="properties.html" class="btn btn-outline-gold btn-lg">View All Properties <i class="fas fa-arrow-right ms-2"></i></a>
+    </div>
+  </section>
+
+  <!-- About Section (same as before) -->
+  <section id="about" class="about-section py-5">
+    <!-- Same content as previous version -->
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+          <div class="about-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80" alt="About Us" class="img-fluid rounded-4 shadow-lg">
+            <div class="experience-badge">
+              <span>15+</span>
+              <small>Years of Excellence</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <span class="section-subtitle">About Us</span>
+          <h2 class="section-title text-start mb-4">We Are <span class="text-gold">Luxury Estates</span> Egypt</h2>
+          <p class="lead">Egypt's premier real estate platform since 2010</p>
+          <p class="text-muted">We specialize in luxury compounds and high-end properties across Egypt's most sought-after locations.</p>
+          <div class="row mt-4">
+            <div class="col-6"><div class="about-feature"><i class="fas fa-check-circle text-gold fs-3 mb-2"></i><h6>Verified Properties</h6></div></div>
+            <div class="col-6"><div class="about-feature"><i class="fas fa-handshake text-gold fs-3 mb-2"></i><h6>Trusted Partners</h6></div></div>
+            <div class="col-6 mt-3"><div class="about-feature"><i class="fas fa-headset text-gold fs-3 mb-2"></i><h6>24/7 Support</h6></div></div>
+            <div class="col-6 mt-3"><div class="about-feature"><i class="fas fa-chart-line text-gold fs-3 mb-2"></i><h6>Best Investment</h6></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section py-5">
+    <!-- Same content as previous version -->
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="text-gold">Us</span></h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 mb-4" data-aos="fade-right">
+          <div class="contact-card text-center p-4"><i class="fas fa-map-marker-alt fa-3x text-gold mb-3"></i><h5>Visit Us</h5><p class="text-muted">5th Settlement, New Cairo, Egypt</p></div>
+          <div class="contact-card text-center p-4 mt-4"><i class="fas fa-phone-alt fa-3x text-gold mb-3"></i><h5>Call Us</h5><p class="text-muted">+20 123 456 789</p></div>
+        </div>
+        <div class="col-lg-8" data-aos="fade-left">
+          <form id="contactForm" class="contact-form p-4 shadow-sm rounded-4">
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name" required></div>
+              <div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email" required></div>
+              <div class="col-12"><input type="text" class="form-control" placeholder="Subject"></div>
+              <div class="col-12"><textarea class="form-control" rows="5" placeholder="Your Message" required></textarea></div>
+              <div class="col-12"><button type="submit" class="btn btn-gold px-5">Send Message</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h5><i class="fas fa-crown text-gold me-2"></i>LUXURY<span class="text-gold">ESTATES</span></h5>
+          <p class="small">Egypt's leading real estate platform for luxury compounds.</p>
+          <div class="social-icons"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-linkedin-in"></i></a></div>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h6>Explore</h6>
+          <ul class="list-unstyled"><li><a href="properties.html">Properties</a></li><li><a href="agents.html">Agents</a></li><li><a href="blog.html">Blog</a></li><li><a href="compare.html">Compare</a></li></ul>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h6>Popular Cities</h6>
+          <ul class="list-unstyled"><li><a href="#">New Cairo</a></li><li><a href="#">Sheikh Zayed</a></li><li><a href="#">North Coast</a></li><li><a href="#">Alexandria</a></li></ul>
+        </div>
+        <div class="col-lg-3 mb-4">
+          <h6>Contact</h6>
+          <ul class="list-unstyled"><li><i class="fas fa-envelope me-2 text-gold"></i> info@luxuryestates.eg</li><li><i class="fas fa-phone-alt me-2 text-gold"></i> +20 123 456 789</li></ul>
+        </div>
+      </div>
+      <hr><div class="text-center py-3 small">&copy; 2025 Luxury Estates Egypt. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
